@@ -1,0 +1,119 @@
+{
+    "experiments": {
+        "Part A: 1A": {
+            "experiment_number": "Part A: 1A",
+            "title": "To determine the hardness of water by EDTA method.",
+            "prior_concept": "Hard water, effect of hard water, hardness causing agents.",
+            "new_concepts": "Complex formation, EDTA, EBT, Ligand.",
+            "theory": {
+                "proposition_1": "✧ Hardness of water is due to the presence of Ca and Mg salts in it.",
+                "proposition_2": "✧ Na₂ EDTA (Disodium salt of ethylene diamine tetra acetic acid) is used for the determination of hardness by virtue of its stability and its complex-forming efficiency with Ca²⁺ and Mg²⁺ from hard water. EBT (Eriochrome black-T) is used as an indicator in above complexometric titration. EBT forms wine red complex with Ca/Mg ions. Addition of EDTA displaces these ions and formation of colorless EDTA-M complex with regeneration of blue-colored dye takes place. This change in color from red to blue marks the end point of titration.",
+                "proposition_3": "✧ From the amount (ml) of standard solution of disodium-EDTA required during complexometric titration with hard water, the amount of hardness present in hard water sample (in ppm) is calculated."
+            },
+            "concept_structure": {
+                "structure_1": "✧ Ca and Mg salts cause hardness.",
+                "structure_2": "✧ Mⁿ⁺ in Hard water → EBT → M-EBT complex (Wine red color) → EDTA → M-EDTA complex → EBT regenerated.",
+                "structure_3": "✧ Hardness determined by → Complexometric titration → Amt. of EDTA required = Amt. of hardness."
+            },
+            "information_input": {
+                "1": "✧ Ca²⁺ + Eriochrome black T → Ca Eriochrome black T (Unstable wine red Complex)",
+                "2": "✧ Ca-Eriochrome black T + EDTA (Unstable wine red Complex) → Ca-EDTA (Colorless complex) + Eriochrome black T (Blue)"
+            },
+            "intellectual_skills": {
+                "1": "✧ To understand the concept of hardness of water and its elimination.",
+                "2": "✧ To understand the theory behind complexometric titration.",
+                "3": "✧ To understand the mechanism of working of indicators and need of buffer.",
+                "4": "✧ To understand the concept of normality, molarity, and calculations for hardness."
+            },
+            "motor_skills": {
+                "1": "✧ Ability to perform titration.",
+                "2": "✧ Ability to handle glassware and preparations of solutions of accurate concentration.",
+                "3": "✧ Ability to recognize the end point of titration by observing visual color change occurring at the end point."
+            },
+            "chemicals": "EDTA, Eriochrome Black T, ZnSO₄, Hard Water Sample.",
+            "apparatus": "Burette, Pipette, Conical Flask, etc.",
+            "stepwise_procedure": {
+                "part1": "✧ Standardization of EDTA solution:\nRinse and fill the burette with a small quantity of EDTA and fill it up to the mark. Pipette out 10 ml ZnSO₄ solution and add into it 5 ml of buffer solution having pH 10. Add 4-5 drops of Eriochrome black T indicator. Titrate this solution against EDTA till the color changes to sky blue. Repeat the procedure three times until constant readings are obtained and find out the molarity of EDTA solution (M₂).",
+                "part2": "✧ Determination of total hardness in water:\nFill the burette with EDTA solution up to the mark. Pipette out 10 ml of water sample and add to it 5 ml of buffer solution having pH 10. Add to it 3-4 drops of Eriochrome black T indicator. Titrate this solution against EDTA till wine red color changes to sky blue. Repeat the procedure for three times until constant readings are obtained and find out the hardness of the water sample."
+            },
+            "calculations": {
+                "1": "✧ Standardizations of EDTA solution: \n        ZnSO₄ = EDTA\n        M₁V₁ = M₂V₂\n        0.01 x 10 = M₂ x CBR\n        M₂ (molar)= (0.01 x 10) / CBR",
+                "2": "✧ Estimation of total hardness: \n        1000ml 1M EDTA = 1 mole of CaCO₃ = 100 gm of CaCO₃\n        𝘟 ml M₂ M EDTA = (𝘟 x M₂ x 100) / 1000 = H gm of CaCO₃\n        If 10 ml of hard water sample contains H gm of CaCO₃\n        Then 1000 ml of hard water sample contains (H x 10³) / 10 = H x 10² gm of CaCO₃\n        The amount of CaCO₃ in milligrams per litre hard water = H x 10² x 10³ = H x 10⁵ ppm"
+            },
+            "result": "Total hardness of water sample = H x 10⁵ ppm"
+        },
+        "Part A: 1B": {
+            "experiment_number": "Part A: 1B",
+            "title": "To determine alkalinity of water sample.",
+            "prior_concept": "Definitions of acids and bases, their types, Neutralization reaction and indicators.",
+            "new_concepts": "Alkalinity of water, Types of Alkalinity, Alkalinity causing Entities.",
+            "theory": {
+                "proposition_1": "✧ The alkalinity of water is mainly due to the hydroxides, carbonates and bicarbonates.",
+                "proposition_2": "✧ Use of highly alkaline water in boiler may lead to caustic embrittlement and deposition of precipitates and sludge in boiler tubes and pipes.",
+                "proposition_3": "✧ Hence, it is essential to have an idea about the nature and extent of alkalinity. This can be determined by performing neutralization titration between alkaline water sample Vs standard acid solution. From the amount of standard acid used, exact amount and nature of alkalinity is found out."
+            },
+            "concept_structure": {
+                "structure_1": "✧ Alkalinity of water is due to Hydroxides, Carbonates and Bicarbonates.",
+                "structure_2": "✧ Alkalinity of water → Caustic Embrittlement → Deposition of ppt → Scales and Sludges → Reduces boiler life.",
+                "structure_3": "✧ Neutralization titration → Water Sample Vs Standard N/50 Acid → Amt. of acid required → Amt of alkalinity and Type of alkalinity."
+            },
+            "information_input": {
+                "1": "✧ The neutralization titration is performed using N/50 acid and it has two end points. First one corresponds to Phenolphthalein end point and second one to methyl orange end point (M).",
+                "2": "✧ To obtain first end point, phenolphthalein is used as indicator and for use of methyl orange is done for yielding second end point.",
+                "3": "✧ Volume of acid required for getting Phenolphthalein end point is V1 and for obtaining methyl orange end point V2."
+            },
+            "intellectual_skills": {
+                "1": "✧ To understand the concept of alkalinity of water and its adverse effect on safety of boiler.",
+                "2": "✧ To understand the method of determination of alkalinities in a given water sample.",
+                "3": "✧ To understand not only amount of alkalinity causing entities but their types also."
+            },
+            "motor_skills": {
+                "1": "✧ Ability to perform neutralization titration using a combination of indicators.",
+                "2": "✧ Ability to handle glassware, chemicals, preparation of solutions.",
+                "3": "✧ Ability to observe correct color change at the end point."
+            },
+            "chemicals": "Water sample, Phenolphthalein, N/50 HCl, Methyl orange.",
+            "apparatus": "Burette, Pipette, Conical Flask, Measuring Cylinder, etc.",
+            "stepwise_procedure": {
+                "part1": "✧ Take 100ml of water sample is tested in a titration flask. To it add 2 to 3 drops of phenolphthalein and titrate the sample against standard N/50 HCl solution until the phenolphthalein end point (P).",
+                "part2": "✧ To this above same solution, add 2 to 3 drops of methyl orange and continue the titration until the sharp color changes from yellow to red. Note the final reading as methyl orange end point (M)."
+            },
+            "calculations": {
+                "1": "✧ Alkalinity is expressed as parts per million in terms of CaCO₃.\nAs 1000ml of 1 N HCl = 50 gm of CaCO₃.\nDetermine alkalinity in water sample in mg/lit (ppm) for Phenolphthalein alkalinity P (considering V₁) in ppm Methyl orange alkalinity M (considering V₂) in ppm.",
+                "2": "✧ P alkalinity = (V₁ x N x 50000) / Vol. of water sample \nM alkalinity = (V₂ x N x 50000) / Vol. of water sample\n\nCompare the values of P and M to determine the relationship between them, as well as the type and amount of alkalinity present."
+            },
+            "result": "Mention the Amount of alkalinity (in ppm)."
+        },
+        "Part B: 2": {
+            "experiment_number": "Part B: 2",
+            "title": "To determine the chloride(Cl⁻) content of water sample by Mohr's method (Argentometric method).",
+            "prior_concept": "Volumetric analysis, Indicator theory.",
+            "new_concepts": "Precipitation titration, Chemical reactions.",
+            "theory": {
+                "proposition_1": "✧ Chlorides are present in water usually as NaCl, MgCl₂ & CaCl₂. Chlorides are not harmful but their concentrations above 250 ppm impart a peculiar taste to the water thus making the water unacceptable for drinking purposes. High concentrations of chloride in water sample indicates pollution. MgCl₂ & CaCl₂ are responsible for permanent hardness of water.",
+                "proposition_2": "✧ Mohr's method is used for the determination of chloride ions in water sample, which is neutral or slightly alkaline. This method determines the chloride ion concentration of a solution by titration with Silver Nitrate. As the Silver Nitrate solution is slowly added, a precipitate of Silver Chloride forms.\nThe indicator used is dilute potassium chromate solution. When all the chloride ions have reacted, any excess Silver Nitrate added will react with Chromate ions to form a red-brown precipitate of Silver Chloride. This procedure is known as Mohr's method.\nThe pH of water sample should be between 7 - 8.5. At pH higher than 8.5, Silver ions get hydrated to form Silver Hydroxide. And at pH below 7(acidic), Potassium Chromate is converted to Potassium Dichromate."
+            },
+            "concept_structure": {
+                "structure_1": "✧ Ag⁺(aq) + Cl⁻ → AgCl(s)   [White ppt]",
+                "structure_2": "✧ 2 AgNO₃(aq) + K₂CrO₄(aq) → Ag₂CrO₄(s) [red-brown ppt] + 2 KNO₃"
+            },
+            "information_input": {
+                "1": "✧ Standard 0.02N silver nitrate solution: Dissolve exactly 3.3978 g of dry solid AgNO₃ in distilled water and dilute it to 1 liter with distilled water in a volumetric flask, then store in a brown bottle.",
+                "2": "✧ 5% Potassium chromate solution: Dissolve 5 g of solid K₂CrO₄ in 100 ml distilled water."            
+            },
+            "chemicals": "Standard 0.02N Silver Nitrate solution and 5% potassium chromate solution as indicator.",
+            "apparatus": "Measuring cylinder, conical flask, volumetric flask, burette, pipette, dropper, Potentiometer, platinum electrode and calomel electrode, etc.",
+            "stepwise_procedure": {
+                "part1": "Back titration:\n✧ Pipette out 50 ml of the given water sample into a 250 ml conical flask and add 5–6 drops of potassium chromate as an indicator. Titrate this yellow-colored solution against standard 0.02N silver nitrate solution taken in burette. Initially white precipitate of silver chloride is formed which appears yellow due to the indicator. When all the chloride ions in water sample get precipitated then addition of an extra drop of silver nitrate forms a reddish-brown precipitate of silver chromate, indicating the endpoint. Note down the burette reading and repeat the same titration for 2 more times. Let the constant burette reading be ‘Y’ ml.",
+                "part2": "Blank titration:\n✧ A blank titration is also carried out as above with distilled water. In a 250 ml conical flask, pipette out 50 ml distilled water and add 5–6 drops of potassium chromate as an indicator. Now titrate it against standard 0.02N silver nitrate solution until the formation of a reddish-brown precipitate at the endpoint. Note down the burette reading and repeat the same titration for 2 more times. Let the constant burette reading be ‘X’ ml."
+            },
+            "calculations": {
+                "1": "✧ Volume of water sample taken for titration = 50 ml.\nVolume of 0.02N silver nitrate that has reacted with the chloride ions = Y - X = Z ml",
+                "2": "1 mole of AgNO₃  =  1 mole of AgCl\n1 mole of AgCl  =  1 mole of Cl⁻\n1 mole of AgNO₃  =  1 mole of Cl⁻\n1000 ml 1N AgNO₃  =  35.5 g of Cl⁻\n1 ml 1N AgNO₃  =  0.0355 g of Cl⁻  =  35.5 mg of Cl⁻  =  Z ml 0.02N AgNO₃  =  Z × 0.02 × 35.5 mg of Cl⁻",
+                "3": "Weight of chloride ions = Z × 0.02 × 35.5 = A mg/50 ml",
+                "4": "Strength of chloride ions per liter = A × (1000/50) = S mg/liter or ppm"
+            },
+            "result": "The given water sample contains S mg/ppm of chloride ions."
+        }
+    }
+}
